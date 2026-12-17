@@ -1,16 +1,16 @@
 {
   "meta": {
     "sport": "MLB",
-    "generated_at": "2026-12-16T21:03:20.635688+00:00",
+    "generated_at": "2026-12-17T17:52:53.567008+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "status": "off_season",
     "tier_definition": "edge-v1",
     "lookahead_days": 0,
-    "source_commit": "8c25e0f4b3d3ef4df5130ea9de3d800089d4f219",
+    "source_commit": "bad051df82792dcfbb5bcd8792bf50ffd996d4b1",
     "total_bets": 0,
     "notes": "MLB off-season",
-    "target_date": "2026-12-16",
+    "target_date": "2026-12-17",
     "picks_count": 0
   },
   "bets": []
